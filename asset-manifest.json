@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio-react/static/css/main.f9d11adf.css",
-    "main.js": "/portfolio-react/static/js/main.8e7d5cf8.js",
+    "main.js": "/portfolio-react/static/js/main.f90a8e2c.js",
     "static/js/453.ececc0a5.chunk.js": "/portfolio-react/static/js/453.ececc0a5.chunk.js",
     "static/media/starry_background.jpeg": "/portfolio-react/static/media/starry_background.fdb3f5b4f41f555aea18.jpeg",
     "static/media/kodekiddo_account_booking.png": "/portfolio-react/static/media/kodekiddo_account_booking.413aa1c2b3c4257b280d.png",
@@ -11,11 +11,11 @@
     "static/media/notes_calendar.webp": "/portfolio-react/static/media/notes_calendar.f17e39f41767f88b8a4b.webp",
     "index.html": "/portfolio-react/index.html",
     "main.f9d11adf.css.map": "/portfolio-react/static/css/main.f9d11adf.css.map",
-    "main.8e7d5cf8.js.map": "/portfolio-react/static/js/main.8e7d5cf8.js.map",
+    "main.f90a8e2c.js.map": "/portfolio-react/static/js/main.f90a8e2c.js.map",
     "453.ececc0a5.chunk.js.map": "/portfolio-react/static/js/453.ececc0a5.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f9d11adf.css",
-    "static/js/main.8e7d5cf8.js"
+    "static/js/main.f90a8e2c.js"
   ]
 }
